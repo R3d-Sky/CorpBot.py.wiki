@@ -1,0 +1,1 @@
+# This page covers how to install the dependancies for CorpBot
